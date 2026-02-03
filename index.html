@@ -10,13 +10,35 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <main class="lotto-machine">
-        <header class="lotto-header">
-            <h1>✨ Lotto Machine ✨</h1>
-        </header>
-        <div id="numbers-container" class="numbers-display"></div>
-        <button id="generate-btn">Generate</button>
-    </main>
+    <div class="container">
+        <main class="lotto-machine">
+            <header class="lotto-header">
+                <h1>✨ Lotto Machine ✨</h1>
+            </header>
+            <div id="numbers-container" class="numbers-display"></div>
+            <button id="generate-btn">Generate</button>
+        </main>
+        <section class="contact-form">
+            <h2>제휴 문의</h2>
+            <form action="https://formspree.io/f/xwvqygrk" method="POST">
+                <label for="name">이름</label>
+                <input id="name" type="text" name="name" required placeholder="이름을 입력하세요">
+                <label for="email">이메일</label>
+                <input id="email" type="email" name="email" required placeholder="이메일 주소를 입력하세요">
+                <label for="company">회사명 (선택)</label>
+                <input id="company" type="text" name="company" placeholder="회사명을 입력하세요">
+                <label for="inquiry-type">문의 유형</label>
+                <select id="inquiry-type" name="inquiry-type">
+                    <option value="partnership">제휴</option>
+                    <option value="advertisement">광고</option>
+                    <option value="other">기타</option>
+                </select>
+                <label for="message">내용</label>
+                <textarea id="message" name="message" required placeholder="문의 내용을 입력하세요"></textarea>
+                <button type="submit">문의하기</button>
+            </form>
+        </section>
+    </div>
     <script src="main.js"></script>
 </body>
 </html>
